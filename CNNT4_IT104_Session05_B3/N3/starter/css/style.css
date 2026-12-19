@@ -1,0 +1,17 @@
+/* Tiêu đề chính và tiêu đề các phần */
+h1, h2 {
+  font-family: Tahoma, sans-serif;
+  color: #1b4f72;
+}
+
+/* Mốc giờ: chỉ các mục cấp 1 của lịch thi đấu */
+.schedule > li {
+  font-weight: 700;
+  color: #1b4f72;
+}
+
+/* Tên các trận: chỉ các mục cấp 2 nằm trong lịch thi đấu */
+.schedule > li > ul > li {
+  font-weight: 400;
+  color: #3d3d3d;
+}
